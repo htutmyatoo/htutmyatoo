@@ -1,7 +1,7 @@
 <p align="right"> <img src="https://komarev.com/ghpvc/?username=htutmyatoo&label=Profile%20views&color=83a15e&style=flat" alt="htutmyatoo" /> </p>
 <p align="center"><img src='http://images6.fanpop.com/image/photos/43000000/-It-was-the-Night-Monkey-Spider-Man-Far-From-Home-2019-spider-man-43030337-540-285.gif' alt="Night Monkey Spider-Man Gif"></p>  
 
-<h1 align="center">👀 Oh, You Found Me! I'm Htut! </h1>
+<h1 align="center"> Oh! 👀 You Found Me! I'm Htut! </h1>
 <h3 align="center">I make music, software and occasionally sense.</h3>
 
 <details>
