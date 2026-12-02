@@ -1,5 +1,5 @@
 <p align="right"> <img src="https://komarev.com/ghpvc/?username=htutmyatoo&label=Profile%20views&color=83a15e&style=flat" alt="htutmyatoo" /> </p>
-<p align="center"><img src='http://images6.fanpop.com/image/photos/43000000/-It-was-the-Night-Monkey-Spider-Man-Far-From-Home-2019-spider-man-43030337-540-285.gif' alt="Night Monkey Spider-Man Gif"></p>  
+<p align="center"><img src='assets/night-monkey-spider-man.gif' alt="Night Monkey Spider-Man Gif"></p>  
 
 <h1 align="center"> Oh! 👀 You Found Me! I'm Htut! </h1>
 <h3 align="center">I make music, software and occasionally sense.</h3>
@@ -7,7 +7,7 @@
 <details>
 <summary><strong>🚀 Background Information</strong></summary>
 <br>
-<img align='right' src='https://i.pinimg.com/564x/67/4c/97/674c9779a74378172cc12720c9e2244f.jpg' width='250'alt="Retro Computer Music Production JPG">
+<img align='right' src='assets/retro-computer-music-production.jpg' width='250'alt="Retro Computer Music Production JPG">
   
 >I'm an *INTP Junior Full-Stack Developer* 🧑🏻 who is currently studying **MSc. Applied Data Science** 👨‍💻 at [**University of Sunderland.**](https://www.sunderland.ac.uk/) I'm also known as [**9teenmine**](https://www.facebook.com/profile.php?id=61573569670327) who is creating the music since 2015. I started learning **Computer Science** 💻 in 2019, **Data Structure and Algorithm** 📈 in 2021, and graduated with **a BSc in Computer Systems Engineering** in 2024. *Computer Music Production* and *Graphic Designing* are my other passionate industries. I contributed on **GitHub** on January 27, 2022.
 </details>
@@ -15,7 +15,7 @@
 <details open="">
 <summary><strong>🪐 General Status</strong></summary>
 <br>
-<img align='right' src='https://i.pinimg.com/564x/4e/71/3c/4e713c4a580873942a94bef175333b1b.jpg' width='250'alt="The Amazing Spider-Man JPG">
+<img align='right' src='assets/amazing-spiderman.jpg' width='250'alt="Amazing Spider-Man JPG">
 
 - 🌱 Currently building **[LetHan](https://lethan-app.vercel.app)**
 - 🤝 Looking for **Software or Data Engineer Jobs**
