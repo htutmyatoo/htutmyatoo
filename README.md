@@ -17,10 +17,10 @@
 <br>
 <img align='right' src='assets/amazing-spiderman.jpg' width='250'alt="Amazing Spider-Man JPG">
 
-- 🌱 Currently building **[LetHan](https://lethan-app.vercel.app)**
-- 🤝 Looking for **Software or Data Engineer Jobs**
-- 📫 Reach me via **[Matrix](https://matrix.to/#/@htutmyatoo:matrix.org)** or social media DMs
-- 🫠 Fun fact: **"*9teen*"** **is my nickname and pet (dog) name** 
+- Currently building **[LetHan](https://lethan-app.vercel.app)** 🌱
+- Looking for **Software or Data Engineer Jobs** 🤝
+- Reach me via **[Matrix](https://matrix.to/#/@htutmyatoo:matrix.org)** or social media DMs 📫
+- Fun fact: **"*9teen*"** **is my nickname and pet (dog) name** 🫠
 </details>
 
 <details>
